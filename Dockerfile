@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 MAINTAINER Pascal Zimmermann <ZPascal>
 
 LABEL org.opencontainers.image.title="Alpine Linux" \
